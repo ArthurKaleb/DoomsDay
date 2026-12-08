@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>Marvel — Guia Doomsday</title>
+<style>
+:root{--bg:#090909;--panel:#151515;--line:#292929;--red:#e62429;--muted:#aaa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif}
+main{max-width:1100px;margin:auto;padding:22px 16px 36px}
+header{margin-bottom:22px}
+h1{font-size:clamp(25px,5vw,38px);margin:0 0 16px;font-weight:900;letter-spacing:.3px}
+.progress-wrap{background:#202020;border-radius:20px;height:10px;overflow:hidden}
+#bar{height:100%;width:0;background:var(--red);transition:width .2s}
+#count{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin-top:9px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:16px}
+.card{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;position:relative;transition:border-color .2s}
+.card.done{border-color:var(--red)}
+.poster{width:100%;aspect-ratio:2/3;display:block;object-fit:cover;background:#202020}
+.info{padding:10px 10px 12px}
+.name{font-size:14px;font-weight:700;line-height:1.3;min-height:36px}
+.year{font-size:12px;color:var(--muted);margin-top:4px}
+.check{display:flex;align-items:center;gap:8px;margin-top:11px;font-size:13px;color:#ddd;cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--red);margin:0}
+.card.done .name{color:#aaa}
+@media(max-width:420px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.name{font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>MARVEL · DOOMSDAY</h1>
+<div class="progress-wrap"><div id="bar"></div></div>
+<div id="count"><span>Progresso</span><span id="numbers">0 / 24</span></div>
+</header>
+<section class="grid" id="grid"></section>
+</main>
+<script>
+const movies = [{"title": "Capitão América: O Primeiro Vingador", "year": 2011, "slug": "capitao-america-o-primeiro-vingador"}, {"title": "Os Vingadores", "year": 2012, "slug": "os-vingadores"}, {"title": "Capitão América: O Soldado Invernal", "year": 2014, "slug": "capitao-america-o-soldado-invernal"}, {"title": "Vingadores: Era de Ultron", "year": 2015, "slug": "vingadores-era-de-ultron"}, {"title": "Capitão América: Guerra Civil", "year": 2016, "slug": "capitao-america-guerra-civil"}, {"title": "Doutor Estranho", "year": 2016, "slug": "doutor-estranho"}, {"title": "Thor: Ragnarok", "year": 2017, "slug": "thor-ragnarok"}, {"title": "Vingadores: Guerra Infinita", "year": 2018, "slug": "vingadores-guerra-infinita"}, {"title": "Vingadores: Ultimato", "year": 2019, "slug": "vingadores-ultimato"}, {"title": "WandaVision", "year": 2021, "slug": "wandavision"}, {"title": "Loki — Temporada 1", "year": 2021, "slug": "loki-temporada-1"}, {"title": "Loki — Temporada 2", "year": 2023, "slug": "loki-temporada-2"}, {"title": "Homem-Aranha: Sem Volta para Casa", "year": 2021, "slug": "homem-aranha-sem-volta-para-casa"}, {"title": "Doutor Estranho no Multiverso da Loucura", "year": 2022, "slug": "doutor-estranho-no-multiverso-da-loucura"}, {"title": "Pantera Negra: Wakanda Para Sempre", "year": 2022, "slug": "pantera-negra-wakanda-para-sempre"}, {"title": "Homem-Formiga e a Vespa: Quantumania", "year": 2023, "slug": "homem-formiga-e-vespa-quantumania"}, {"title": "Agatha Desde Sempre", "year": 2024, "slug": "agatha-desde-sempre"}, {"title": "Deadpool & Wolverine", "year": 2024, "slug": "deadpool-e-wolverine"}, {"title": "Thunderbolts*", "year": 2025, "slug": "thunderbolts"}, {"title": "Quarteto Fantástico: Primeiros Passos", "year": 2025, "slug": "quarteto-fantastico-primeiros-passos"}, {"title": "X-Men", "year": 2000, "slug": "x-men"}, {"title": "X2: X-Men United", "year": 2003, "slug": "x-men-2"}, {"title": "X-Men: Dias de um Futuro Esquecido", "year": 2014, "slug": "x-men-dias-de-um-futuro-esquecido"}, {"title": "Logan", "year": 2017, "slug": "logan"}];
+const STORAGE_KEY = "marvel-doomsday-watchlist-v1";
+let watched = {};
+try { watched = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}") || {}; } catch(e) { watched = {}; }
+
+const grid = document.getElementById("grid");
+const bar = document.getElementById("bar");
+const numbers = document.getElementById("numbers");
+
+function updateProgress() {
+  const total = movies.filter(m => watched[m.slug]).length;
+  numbers.textContent = `${total} / ${movies.length}`;
+  bar.style.width = `${(total / movies.length) * 100}%`;
+}
+
+function posterSource(slug) {
+  return `${slug}.jpg`;
+}
+
+movies.forEach(movie => {
+  const card = document.createElement("article");
+  card.className = "card" + (watched[movie.slug] ? " done" : "");
+  const img = document.createElement("img");
+  img.className = "poster";
+  img.src = posterSource(movie.slug);
+  img.alt = movie.title;
+  img.loading = "lazy";
+  img.onerror = () => {
+    if (!img.dataset.triedPng) {
+      img.dataset.triedPng = "1";
+      img.src = `${movie.slug}.png`;
+    } else if (!img.dataset.triedWebp) {
+      img.dataset.triedWebp = "1";
+      img.src = `${movie.slug}.webp`;
+    }
+  };
+
+  const info = document.createElement("div");
+  info.className = "info";
+  const name = document.createElement("div");
+  name.className = "name";
+  name.textContent = movie.title;
+  const year = document.createElement("div");
+  year.className = "year";
+  year.textContent = movie.year;
+  const label = document.createElement("label");
+  label.className = "check";
+  const checkbox = document.createElement("input");
+  checkbox.type = "checkbox";
+  checkbox.checked = !!watched[movie.slug];
+  const text = document.createElement("span");
+  text.textContent = "Assistido";
+  checkbox.addEventListener("change", () => {
+    watched[movie.slug] = checkbox.checked;
+    if (!checkbox.checked) delete watched[movie.slug];
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(watched)); } catch(e) {}
+    card.classList.toggle("done", checkbox.checked);
+    updateProgress();
+  });
+  label.append(checkbox, text);
+  info.append(name, year, label);
+  card.append(img, info);
+  grid.append(card);
+});
+updateProgress();
+</script>
+</body>
+</html>
