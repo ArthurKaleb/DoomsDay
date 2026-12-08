@@ -1,0 +1,218 @@
+{
+  "capitao-america-o-primeiro-vingador": {
+    "arquivo": "capitao-america-o-primeiro-vingador.jpg",
+    "titulo": "Captain America: The First Avenger",
+    "ano": 2011,
+    "tmdb_id": 1771,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/1771"
+  },
+  "os-vingadores": {
+    "arquivo": "os-vingadores.jpg",
+    "titulo": "The Avengers",
+    "ano": 2012,
+    "tmdb_id": 24428,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/24428"
+  },
+  "capitao-america-o-soldado-invernal": {
+    "arquivo": "capitao-america-o-soldado-invernal.jpg",
+    "titulo": "Captain America: The Winter Soldier",
+    "ano": 2014,
+    "tmdb_id": 100402,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/100402"
+  },
+  "vingadores-era-de-ultron": {
+    "arquivo": "vingadores-era-de-ultron.jpg",
+    "titulo": "Avengers: Age of Ultron",
+    "ano": 2015,
+    "tmdb_id": 99861,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/99861"
+  },
+  "capitao-america-guerra-civil": {
+    "arquivo": "capitao-america-guerra-civil.jpg",
+    "titulo": "Captain America: Civil War",
+    "ano": 2016,
+    "tmdb_id": 271110,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/271110"
+  },
+  "doutor-estranho": {
+    "arquivo": "doutor-estranho.jpg",
+    "titulo": "Doctor Strange",
+    "ano": 2016,
+    "tmdb_id": 284052,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/284052"
+  },
+  "thor-ragnarok": {
+    "arquivo": "thor-ragnarok.jpg",
+    "titulo": "Thor: Ragnarok",
+    "ano": 2017,
+    "tmdb_id": 284053,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/284053"
+  },
+  "vingadores-guerra-infinita": {
+    "arquivo": "vingadores-guerra-infinita.jpg",
+    "titulo": "Avengers: Infinity War",
+    "ano": 2018,
+    "tmdb_id": 299536,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/299536"
+  },
+  "vingadores-ultimato": {
+    "arquivo": "vingadores-ultimato.jpg",
+    "titulo": "Avengers: Endgame",
+    "ano": 2019,
+    "tmdb_id": 299534,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/299534"
+  },
+  "wandavision": {
+    "arquivo": "wandavision.jpg",
+    "titulo": "WandaVision",
+    "ano": 2021,
+    "tmdb_id": 85271,
+    "tipo": "tv",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/tv/85271"
+  },
+  "loki-temporada-1": {
+    "arquivo": "loki-temporada-1.jpg",
+    "titulo": "Loki",
+    "ano": 2021,
+    "tmdb_id": 84958,
+    "tipo": "season",
+    "temporada": 1,
+    "url_tmdb": "https://www.themoviedb.org/tv/84958"
+  },
+  "loki-temporada-2": {
+    "arquivo": "loki-temporada-2.jpg",
+    "titulo": "Loki",
+    "ano": 2021,
+    "tmdb_id": 84958,
+    "tipo": "season",
+    "temporada": 2,
+    "url_tmdb": "https://www.themoviedb.org/tv/84958"
+  },
+  "homem-aranha-sem-volta-para-casa": {
+    "arquivo": "homem-aranha-sem-volta-para-casa.jpg",
+    "titulo": "Spider-Man: No Way Home",
+    "ano": 2021,
+    "tmdb_id": 634649,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/634649"
+  },
+  "doutor-estranho-no-multiverso-da-loucura": {
+    "arquivo": "doutor-estranho-no-multiverso-da-loucura.jpg",
+    "titulo": "Doctor Strange in the Multiverse of Madness",
+    "ano": 2022,
+    "tmdb_id": 453395,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/453395"
+  },
+  "pantera-negra-wakanda-para-sempre": {
+    "arquivo": "pantera-negra-wakanda-para-sempre.jpg",
+    "titulo": "Black Panther: Wakanda Forever",
+    "ano": 2022,
+    "tmdb_id": 505642,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/505642"
+  },
+  "homem-formiga-e-vespa-quantumania": {
+    "arquivo": "homem-formiga-e-vespa-quantumania.jpg",
+    "titulo": "Ant-Man and the Wasp: Quantumania",
+    "ano": 2023,
+    "tmdb_id": 640146,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/640146"
+  },
+  "agatha-desde-sempre": {
+    "arquivo": "agatha-desde-sempre.jpg",
+    "titulo": "Agatha All Along",
+    "ano": 2024,
+    "tmdb_id": 138501,
+    "tipo": "tv",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/tv/138501"
+  },
+  "deadpool-e-wolverine": {
+    "arquivo": "deadpool-e-wolverine.jpg",
+    "titulo": "Deadpool & Wolverine",
+    "ano": 2024,
+    "tmdb_id": 533535,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/533535"
+  },
+  "thunderbolts": {
+    "arquivo": "thunderbolts.jpg",
+    "titulo": "Thunderbolts*",
+    "ano": 2025,
+    "tmdb_id": 986056,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/986056"
+  },
+  "quarteto-fantastico-primeiros-passos": {
+    "arquivo": "quarteto-fantastico-primeiros-passos.jpg",
+    "titulo": "The Fantastic Four: First Steps",
+    "ano": 2025,
+    "tmdb_id": 617126,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/617126"
+  },
+  "x-men": {
+    "arquivo": "x-men.jpg",
+    "titulo": "X-Men",
+    "ano": 2000,
+    "tmdb_id": 36657,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/36657"
+  },
+  "x-men-2": {
+    "arquivo": "x-men-2.jpg",
+    "titulo": "X2",
+    "ano": 2003,
+    "tmdb_id": 36658,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/36658"
+  },
+  "x-men-dias-de-um-futuro-esquecido": {
+    "arquivo": "x-men-dias-de-um-futuro-esquecido.jpg",
+    "titulo": "X-Men: Days of Future Past",
+    "ano": 2014,
+    "tmdb_id": 127585,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/127585"
+  },
+  "logan": {
+    "arquivo": "logan.jpg",
+    "titulo": "Logan",
+    "ano": 2017,
+    "tmdb_id": 263115,
+    "tipo": "movie",
+    "temporada": null,
+    "url_tmdb": "https://www.themoviedb.org/movie/263115"
+  }
+}
